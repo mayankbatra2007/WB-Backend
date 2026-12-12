@@ -38,3 +38,16 @@ try{
 // database	Database we want to use
 // password	MySQL password
 // createConnection()	Creates a connection to MySQL
+
+
+// Using SQL from CLI
+// CLI = Command Line Interface.
+
+// You can execute SQL commands directly through your terminal.
+// & "C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe" -u root -p
+
+// Enter your MySQL password.
+
+// Now you can execute SQL commands.
+// SHOW DATABASES;
+
